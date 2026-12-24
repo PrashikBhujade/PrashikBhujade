@@ -56,8 +56,8 @@
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrashikBhujade&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=PrashikBhujade&theme=github-dark-blue&hide_border=true&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=cbd5e1&dates=64748b" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PrashikBhujade&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&bg_color=0f172a&title_color=34d399&icon_color=34d399&text_color=cbd5e1" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=PrashikBhujade&theme=tokyonight&hide_border=true&background=0f172a&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=cbd5e1&dates=94a3b8" height="165" alt="GitHub Streak" />
 </p>
 
 <div align="center">
