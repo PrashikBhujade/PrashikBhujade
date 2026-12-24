@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Animated DevOps &amp; Cloud Tech Stack Architecture">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="290" rx="14" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+
+  <circle cx="28" cy="24" r="5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="46" cy="24" r="5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="64" cy="24" r="5" fill="#10b981" opacity="0.85"/>
+  <text x="86" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8">
+    prashik@cloudblitz:~/infrastructure — animated-devops-stack
+  </text>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <path d="M 285 168 L 325 168" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M 580 168 L 620 168" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M 875 168 L 915 168" stroke="#1e293b" stroke-width="2.5"/>
+
+  <circle r="3.5" fill="#34d399" filter="url(#neon)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 285 168 L 325 168"/>
+  </circle>
+  <circle r="3.5" fill="#38bdf8" filter="url(#neon)">
+    <animateMotion dur="2.2s" begin="0.6s" repeatCount="indefinite" path="M 580 168 L 620 168"/>
+  </circle>
+  <circle r="3.5" fill="#a78bfa" filter="url(#neon)">
+    <animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite" path="M 875 168 L 915 168"/>
+  </circle>
+
+  <g>
+    <rect x="25" y="64" width="260" height="202" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="44" cy="88" r="4" fill="#34d399" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="56" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#34d399">
+      01. CLOUD &amp; LINUX
+    </text>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="40" y="110" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="54" y="128" fill="#e2e8f0">AWS EC2 · S3 · CloudFront · IAM</text>
+      <rect x="40" y="146" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="54" y="164" fill="#e2e8f0">Linux / Ubuntu Server Admin</text>
+      <rect x="40" y="182" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="54" y="200" fill="#e2e8f0">VPS · DNS · Firewalls · SGs</text>
+      <rect x="40" y="218" width="230" height="28" rx="6" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.5"/><text x="54" y="236" fill="#6ee7b7">FinOps: 30–40% Cost Saved</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="325" y="64" width="255" height="202" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="344" cy="88" r="4" fill="#38bdf8" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="356" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#38bdf8">
+      02. CONTAINERS &amp; CI/CD
+    </text>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="340" y="110" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="354" y="128" fill="#e2e8f0">Docker · Docker Compose</text>
+      <rect x="340" y="146" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="354" y="164" fill="#e2e8f0">Podman · PM2 Orchestration</text>
+      <rect x="340" y="182" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="354" y="200" fill="#e2e8f0">Nginx Reverse Proxy · SSL/TLS</text>
+      <rect x="340" y="218" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="354" y="236" fill="#e2e8f0">Git · Bitbucket · CI/CD</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="620" y="64" width="255" height="202" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="639" cy="88" r="4" fill="#a78bfa" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="651" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#a78bfa">
+      03. APP &amp; DATA LAYER
+    </text>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="635" y="110" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="649" y="128" fill="#e2e8f0">Node.js · Express · WebSockets</text>
+      <rect x="635" y="146" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="649" y="164" fill="#e2e8f0">React · Vite · TypeScript</text>
+      <rect x="635" y="182" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="649" y="200" fill="#e2e8f0">MongoDB (Indexing &amp; Tuning)</text>
+      <rect x="635" y="218" width="225" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="649" y="236" fill="#e2e8f0">Redis Caching · Workers</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="915" y="64" width="260" height="202" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="934" cy="88" r="4" fill="#f59e0b" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="946" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#fbbf24">
+      04. SRE &amp; SECURITY
+    </text>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="930" y="110" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="944" y="128" fill="#e2e8f0">Entra ID SSO · JWT · RBAC</text>
+      <rect x="930" y="146" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="944" y="164" fill="#e2e8f0">S3 Presigned URLs · CORS</text>
+      <rect x="930" y="182" width="230" height="28" rx="6" fill="#0f172a" stroke="#334155"/><text x="944" y="200" fill="#e2e8f0">502/503 Incident Response</text>
+      <rect x="930" y="218" width="230" height="28" rx="6" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.5"/><text x="944" y="236" fill="#6ee7b7">97% Uptime · S3 Backup/DR</text>
+    </g>
+  </g>
+</svg>
